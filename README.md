@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there, I'm Bela 👋
+
+I'm a Computer Science Student based in Germany, currently in my 6th semester. I'm passionate about building efficient systems, exploring AI, and creating tools that help other developers.
 
 <!--
 **bstummer/bstummer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
